@@ -1,7 +1,7 @@
 from pwn import *
 
 
-exe = ELF('/challenge/ello-ackers')
+exe = ELF('1')
 p = process(exe.path)
 context.arch = 'amd64'
 #note:
